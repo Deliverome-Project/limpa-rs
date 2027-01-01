@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools==84.2.1", "setuptools-rust==1.13.0"]
+requires = ["setuptools==84.2.1", "setuptools-rust==1.14.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -11,7 +11,7 @@ requires-python = ">=3.14"
 license = "GPL-3.0-or-later"
 license-files = ["LICENSE", "NOTICE", "LICENSES/*"]
 authors = [{name = "Rebecca Carlson"}, {name = "Deliverome Project"}]
-dependencies = ["numpy==2.5.5", "pandas==3.1.1"]
+dependencies = ["numpy==2.5.5", "pandas==3.1.2"]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Operating System :: MacOS",
@@ -47,7 +47,7 @@ testpaths = ["tests/python"]
 
 [dependency-groups]
 ci = [
-  "build==1.6.1", "pytest==9.2.0", "setuptools==84.2.1", "setuptools-rust==1.13.0",
+  "build==1.6.1", "pytest==9.2.0", "setuptools==84.2.1", "setuptools-rust==1.14.0",
   "pip-audit==2.10.1", "zizmor==1.33.1",
 ]
 
